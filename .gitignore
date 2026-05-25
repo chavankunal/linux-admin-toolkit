@@ -1,0 +1,11 @@
+# Logs
+logs/
+
+# Backup files
+reports/*.tar.gz
+
+# SSH keys
+*.pem
+*.key
+id_rsa
+id_ed25519

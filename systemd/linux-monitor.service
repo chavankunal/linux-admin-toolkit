@@ -1,0 +1,8 @@
+[Unit]
+Description=Linux Monitoring Service
+
+[Service]
+ExecStart=/bin/bash /home/user/linux-admin-toolkit/scripts/system_monitor.sh
+
+[Install]
+WantedBy=multi-user.target
